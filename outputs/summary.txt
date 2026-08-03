@@ -1,0 +1,36 @@
+Iterated Prisoner's Dilemma Tournament - Summary
+==================================================
+
+Rounds per match: 200
+Noise level: 5%
+Evolutionary generations: 100
+
+Ranking - No Noise
+  1. Grudger (4394.0)
+  2. Tit-for-Tat (4272.0)
+  3. Generous Tit-for-Tat (4193.0)
+  4. Tit-for-Two-Tats (4178.0)
+  5. Pavlov (Win-Stay-Lose-Shift) (4131.0)
+  6. Always Cooperate (3939.0)
+  7. Random (3496.0)
+  8. Always Defect (3276.0)
+
+Ranking - Noisy
+  1. Generous Tit-for-Tat (3585.0)
+  2. Pavlov (Win-Stay-Lose-Shift) (3568.0)
+  3. Tit-for-Tat (3560.0)
+  4. Grudger (3518.0)
+  5. Always Defect (3497.0)
+  6. Tit-for-Two-Tats (3496.0)
+  7. Random (3401.0)
+  8. Always Cooperate (3210.0)
+
+Final Evolutionary Population Shares
+  Generous Tit-for-Tat: 41.8%
+  Tit-for-Two-Tats: 40.3%
+  Tit-for-Tat: 12.4%
+  Always Cooperate: 4.5%
+  Random: 0.7%
+  Pavlov (Win-Stay-Lose-Shift): 0.4%
+  Grudger: 0.0%
+  Always Defect: 0.0%
